@@ -50,7 +50,7 @@ from game_registry  import REGISTRY, get_game, LAUNCHER_W, LAUNCHER_H
  
 # ── launcher constants ────────────────────────────────────────────────────────
 FPS            = 30
-WINDOW_NAME    = "CV Game Hub"
+WINDOW_NAME    = "AirPlayX"
 LAUNCH_FADE_S  = 0.40    # transition duration in seconds
  
 # State labels
