@@ -1,6 +1,12 @@
 # 🚀 AirPlayX — Gesture Controlled Gaming System
 
 <p align="center">
+  <a href="https://github.com/bhuvanasija/AirPlayX/stargazers"><img src="https://img.shields.io/github/stars/bhuvanasija/AirPlayX?style=for-the-badge&color=yellow" alt="Stars Badge"/></a>
+  <a href="https://github.com/bhuvanasija/AirPlayX/network/members"><img src="https://img.shields.io/github/forks/bhuvanasija/AirPlayX?style=for-the-badge&color=orange" alt="Forks Badge"/></a>
+  <a href="https://github.com/bhuvanasija/AirPlayX/issues"><img src="https://img.shields.io/github/issues/bhuvanasija/AirPlayX?style=for-the-badge&color=red" alt="Issues Badge"/></a>
+</p>
+
+<p align="center">
   <b>Play Games Without Touch — Just Move Your Hands ✋🎮</b><br>
   <i>Computer Vision powered interactive gaming experience</i>
 </p>
@@ -17,8 +23,8 @@ It enables users to interact with multiple games using **real-time hand tracking
 ## 🎥 Demo Video
 
 <p align="center">
-  <a href="https://youtu.be/Cq3-9NhCz-Y">
-    <img src="https://img.youtube.com/vi/Cq3-9NhCz-Y/maxresdefault.jpg" width="700">
+  <a href="https://www.youtube.com/watch?v=PR1IClEgciI" target="_blank">
+    <img src="https://img.youtube.com/vi/PR1IClEgciI/maxresdefault.jpg" width="700" alt="AirPlayX Demo Video">
   </a>
 </p>
 
